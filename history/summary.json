@@ -22,17 +22,17 @@
     "url": "https://forum.kaisaba.net",
     "icon": "https://raw.githubusercontent.com/kaisaba-group/status/master/assets/forum.png",
     "slug": "かい鯖グループ-フォーラム",
-    "status": "down",
-    "uptime": "98.19%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "92.63%",
-    "uptimeMonth": "98.30%",
-    "uptimeYear": "98.19%",
-    "time": 1792,
-    "timeDay": 10232,
-    "timeWeek": 4111,
-    "timeMonth": 1926,
-    "timeYear": 1792,
+    "status": "up",
+    "uptime": "98.04%",
+    "uptimeDay": "84.41%",
+    "uptimeWeek": "90.45%",
+    "uptimeMonth": "97.80%",
+    "uptimeYear": "98.04%",
+    "time": 1784,
+    "timeDay": 7104,
+    "timeWeek": 3860,
+    "timeMonth": 1896,
+    "timeYear": 1784,
     "dailyMinutesDown": {
       "2026-10-09": 461,
       "2026-10-08": 143,
@@ -41,7 +41,7 @@
       "2026-11-08": 418,
       "2026-12-17": 393,
       "2026-12-16": 345,
-      "2026-12-18": 5
+      "2026-12-18": 225
     }
   },
   {
@@ -67,16 +67,16 @@
     "url": "https://bac0n.f5.si/",
     "icon": "https://raw.githubusercontent.com/kaisaba-group/status/master/assets/bacon.png",
     "slug": "ベーコンウェブ",
-    "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "92.77%",
-    "uptimeMonth": "98.34%",
-    "uptimeYear": "98.20%",
+    "status": "up",
+    "uptime": "98.06%",
+    "uptimeDay": "84.74%",
+    "uptimeWeek": "90.59%",
+    "uptimeMonth": "97.84%",
+    "uptimeYear": "98.06%",
     "time": 755,
-    "timeDay": 763,
-    "timeWeek": 692,
-    "timeMonth": 735,
+    "timeDay": 741,
+    "timeWeek": 695,
+    "timeMonth": 734,
     "timeYear": 755,
     "dailyMinutesDown": {
       "2026-10-09": 461,
@@ -86,7 +86,7 @@
       "2026-11-08": 418,
       "2026-12-17": 388,
       "2026-12-16": 340,
-      "2026-12-18": 0
+      "2026-12-18": 220
     }
   },
   {
