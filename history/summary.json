@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 657,
     "timeDay": 1025,
-    "timeWeek": 928,
-    "timeMonth": 756,
+    "timeWeek": 914,
+    "timeMonth": 755,
     "timeYear": 657,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,17 @@
     "url": "https://forum.kaisaba.net",
     "icon": "https://raw.githubusercontent.com/kaisaba-group/status/master/assets/forum.png",
     "slug": "かい鯖グループ-フォーラム",
-    "status": "up",
-    "uptime": "98.18%",
-    "uptimeDay": "73.61%",
-    "uptimeWeek": "92.68%",
-    "uptimeMonth": "98.31%",
-    "uptimeYear": "98.18%",
-    "time": 1639,
-    "timeDay": 7170,
-    "timeWeek": 2537,
-    "timeMonth": 1393,
-    "timeYear": 1639,
+    "status": "down",
+    "uptime": "98.19%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "92.63%",
+    "uptimeMonth": "98.30%",
+    "uptimeYear": "98.19%",
+    "time": 1792,
+    "timeDay": 10232,
+    "timeWeek": 4111,
+    "timeMonth": 1926,
+    "timeYear": 1792,
     "dailyMinutesDown": {
       "2026-10-09": 461,
       "2026-10-08": 143,
@@ -40,7 +40,8 @@
       "2026-10-28": 227,
       "2026-11-08": 418,
       "2026-12-17": 393,
-      "2026-12-16": 345
+      "2026-12-16": 345,
+      "2026-12-18": 5
     }
   },
   {
@@ -56,8 +57,8 @@
     "uptimeYear": "100.00%",
     "time": 607,
     "timeDay": 761,
-    "timeWeek": 734,
-    "timeMonth": 620,
+    "timeWeek": 726,
+    "timeMonth": 632,
     "timeYear": 607,
     "dailyMinutesDown": {}
   },
@@ -66,16 +67,16 @@
     "url": "https://bac0n.f5.si/",
     "icon": "https://raw.githubusercontent.com/kaisaba-group/status/master/assets/bacon.png",
     "slug": "ベーコンウェブ",
-    "status": "up",
-    "uptime": "98.19%",
-    "uptimeDay": "73.94%",
+    "status": "down",
+    "uptime": "98.20%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "92.77%",
     "uptimeMonth": "98.34%",
-    "uptimeYear": "98.19%",
+    "uptimeYear": "98.20%",
     "time": 755,
-    "timeDay": 623,
-    "timeWeek": 698,
-    "timeMonth": 746,
+    "timeDay": 763,
+    "timeWeek": 692,
+    "timeMonth": 735,
     "timeYear": 755,
     "dailyMinutesDown": {
       "2026-10-09": 461,
@@ -84,7 +85,8 @@
       "2026-10-28": 222,
       "2026-11-08": 418,
       "2026-12-17": 388,
-      "2026-12-16": 340
+      "2026-12-16": 340,
+      "2026-12-18": 0
     }
   },
   {
@@ -100,8 +102,8 @@
     "uptimeYear": "100.00%",
     "time": 135,
     "timeDay": 139,
-    "timeWeek": 141,
-    "timeMonth": 139,
+    "timeWeek": 138,
+    "timeMonth": 140,
     "timeYear": 135,
     "dailyMinutesDown": {}
   }
